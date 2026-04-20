@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DropMarket Pro - Votre Partenaire Dropshipping</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .supplier-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        .product-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+        }
+        .product-card:hover {
+            border-color: #667eea;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i class="fas fa-rocket text-indigo-600 text-2xl mr-2"></i>
+                        <span class="font-bold text-xl text-gray-800">DropMarket Pro</span>
+                    </div>
+                    <div class="hidden md:flex items-center space-x-8">
+                        <a href="#accueil" class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition">Accueil</a>
+                        <a href="#fournisseurs" class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition">Fournisseurs</a>
+                        <a href="#produits" class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition">Produits Tendance</a>
+                        <a href="#niches" class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition">Niches Rentables</a>
+                        <a href="#faq" class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition">FAQ</a>
+                        <a href="#contact" class="bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-indigo-700 transition">Nous Contacter</a>
+                    </div>
+                    <div class="flex items-center md:hidden">
+                        <button class="text-gray-700 hover:text-indigo-600 focus:outline-none">
+                            <i class="fas fa-bars text-xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="gradient-bg pt-32 pb-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl">
+                Votre Partenaire Dropshipping
+                <span class="block text-indigo-200">Premium en Europe</span>
+            </h1>
+            <p class="mt-3 max-w-md mx-auto text-base text-indigo-100 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl">
+                Découvrez les fournisseurs les plus fiables, les produits tendance et les stratégies gagnantes pour développer votre boutique en ligne.
+            </p>
+            <div class="mt-10 max-w-sm mx-auto sm:max-w-none sm:flex sm:justify-center">
+                <div class="space-y-4 sm:space-y-0 sm:mx-auto sm:inline-grid sm:grid-cols-2 sm:gap-5">
+                    <a href="#fournisseurs" class="flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-indigo-700 bg-white hover:bg-indigo-50 md:py-4 md:text-lg md:px-10 transition">
+                        Voir les Fournisseurs
+                    </a>
+                    <a href="#produits" class="flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-500 hover:bg-indigo-600 md:py-4 md:text-lg md:px-10 transition">
+                        Découvrir les Produits
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fournisseurs Section -->
+    <section id="fournisseurs" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    <span class="text-indigo-600">Fournisseurs</span> Vérifiés
+                </h2>
+                <p class="mt-4 text-xl text-gray-500">Sélectionnés pour leur fiabilité, leurs délais courts et leur service client professionnel.</p>
+            </div>
+            <div class="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                <!-- BigBuy -->
+                <div class="supplier-card rounded-2xl p-8 card-hover">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-gray-900">BigBuy</h3>
+                        <span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Espagne</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Leader européen avec +400 000 produits. Entrepôt en Espagne pour une livraison rapide vers toute l'Europe (24-72h).</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> Catalogue généraliste</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> Intégration Shopify/WooCommerce</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> À partir de 69€/mois</li>
+                    </ul>
+                    <a href="https://www.bigbuy.eu" target="_blank" class="block w-full text-center bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition">Visiter BigBuy</a>
+                </div>
+
+                <!-- Spocket -->
+                <div class="supplier-card rounded-2xl p-8 card-hover">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-gray-900">Spocket</h3>
+                        <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Europe & USA</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Fournisseurs vérifiés avec délais de 48-96h. Spécialisé en mode, maison et beauté.</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> 80% fournisseurs US/EU</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> Échantillons disponibles</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> 39€/mois</li>
+                    </ul>
+                    <a href="https://www.spocket.co" target="_blank" class="block w-full text-center bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition">Visiter Spocket</a>
+                </div>
+
+                <!-- CJ Dropshipping -->
+                <div class="supplier-card rounded-2xl p-8 card-hover">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-gray-900">CJ Dropshipping</h3>
+                        <span class="bg-orange-100 text-orange-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Global</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Gigantesque catalogue avec entrepôts en Europe. Parfait pour les budgets serrés et gros volumes.</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> 1M+ produits</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> Entrepôts EU/US/UK</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> Gratuit</li>
+                    </ul>
+                    <a href="https://www.cjdropshipping.com" target="_blank" class="block w-full text-center bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition">Visiter CJ</a>
+                </div>
+
+                <!-- BrandsGateway -->
+                <div class="supplier-card rounded-2xl p-8 card-hover">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-gray-900">BrandsGateway</h3>
+                        <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Luxury</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Spécialiste de la mode de luxe avec +90 000 articles. Marges jusqu'à 250%.</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> Marques premium (Nike, Adidas...)</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> Livraison 3-7 jours</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> À partir de 99€/mois</li>
+                    </ul>
+                    <a href="https://www.brandsgateway.com" target="_blank" class="block w-full text-center bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition">Visiter BrandsGateway</a>
+                </div>
+
+                <!-- Syncee -->
+                <div class="supplier-card rounded-2xl p-8 card-hover">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-gray-900">Syncee</h3>
+                        <span class="bg-teal-100 text-teal-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Europe</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Plateforme d'intégration multi-fournisseurs avec focus européen. Automatisation complète.</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> +1M produits</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> Filtres avancés</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> 39€/mois</li>
+                    </ul>
+                    <a href="https://www.syncee.com" target="_blank" class="block w-full text-center bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition">Visiter Syncee</a>
+                </div>
+
+                <!-- VidaXL -->
+                <div class="supplier-card rounded-2xl p-8 card-hover">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-gray-900">VidaXL</h3>
+                        <span class="bg-yellow-100 text-yellow-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">Pays-Bas</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">Spécialiste maison, jardin et mobilier. Livraison 48-72h depuis les Pays-Bas.</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> +100k références</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> Produits volumineux</li>
+                        <li class="flex items"><i class="fas fa-check text-green-500 mr-2"></i> Sans abonnement</li>
+                    </ul>
+                    <a href="https://www.vidaxl.com" target="_blank" class="block w-full text-center bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition">Visiter VidaXL</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produits Tendance Section -->
+    <section id="produits" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    Produits <span class="text-indigo-600">Tendance 2025</span>
+                </h2>
+                <p class="mt-4 text-xl text-gray-500">Les niches les plus rentables et demandées pour maximiser vos profits.</p>
+            </div>
+
+            <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+                <!-- Produit 1 -->
+                <div class="product-card rounded-xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                        <i class="fas fa-leaf text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Produits Écologiques</h3>
+                        <p class="text-gray-600 text-sm mb-4">Brosses à dents en bambou, sacs réutilisables, produits zéro-déchet.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-indigo-600 font-bold">Marge: 40-60%</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full">En croissance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="product-card rounded-xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <i class="fas fa-dumbbell text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Fitness & Maison</h3>
+                        <p class="text-gray-600 text-sm mb-4">Bandes de résistance, haltères, tapis de yoga, équipement sportif.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-indigo-600 font-bold">Marge: 35-50%</span>
+                            <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Stable</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="product-card rounded-xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-mobile-alt text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Accessoires Tech</h3>
+                        <p class="text-gray-600 text-sm mb-4">Coques personnalisées, chargeurs sans fil, supports innovants.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-indigo-600 font-bold">Marge: 30-45%</span>
+                            <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full">Viral</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 4 -->
+                <div class="product-card rounded-xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center">
+                        <i class="fas fa-paw text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Fournitures Animaux</h3>
+                        <p class="text-gray-600 text-sm mb-4">Jouets intelligents, accessoires de toilettage, nourriture premium.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-indigo-600 font-bold">Marge: 45-65%</span>
+                            <span class="bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full">Fidélité élevée</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 5 -->
+                <div class="product-card rounded-xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center">
+                        <i class="fas fa-spa text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Beauté & Bien-être</h3>
+                        <p class="text-gray-600 text-sm mb-4">Soins naturels, accessoires de beauté, produits de relaxation.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-indigo-600 font-bold">Marge: 50-70%</span>
+                            <span class="bg-pink-100 text-pink-800 text-xs px-2 py-1 rounded-full">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 6 -->
+                <div class="product-card rounded-xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-gray-400 to-gray-600 flex items-center justify-center">
+                        <i class="fas fa-car text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Accessoires Auto</h3>
+                        <p class="text-gray-600 text-sm mb-4">Caméras de tableau de bord, supports téléphone, organisateurs.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-indigo-600 font-bold">Marge: 35-55%</span>
+                            <span class="bg-gray-100 text-gray-800 text-xs px-2 py-1 rounded-full">Demande constante</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 7 -->
+                <div class="product-card rounded-xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-teal-400 to-teal-600 flex items-center justify-center">
+                        <i class="fas fa-home text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Maison Connectée</h3>
+                        <p class="text-gray-600 text-sm mb-4">Gadgets intelligents, organisation, décoration fonctionnelle.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-indigo-600 font-bold">Marge: 40-60%</span>
+                            <span class="bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full">Tendance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 8 -->
+                <div class="product-card rounded-xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-red-400 to-red-600 flex items-center justify-center">
+                        <i class="fas fa-baby text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Produits pour Bébés</h3>
+                        <p class="text-gray-600 text-sm mb-4">Articles écologiques pour bébés, jouets éducatifs, accessoires pratiques.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-indigo-600 font-bold">Marge: 45-60%</span>
+                            <span class="bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full">Marché fidèle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Niches Rentables Section -->
+    <section id="niches" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    Pourquoi Choisir Ces <span class="text-indigo-600">Niches ?</span>
+                </h2>
+                <p class="mt-4 text-xl text-gray-500">Analyse basée sur la demande du marché, la rentabilité et la concurrence.</p>
+            </div>
+
+            <div class="grid gap-8 md:grid-cols-3">
+                <div class="bg-gradient-to-br from-indigo-50 to-blue-50 rounded-2xl p-8 border border-indigo-100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-indigo-100 rounded-full p-3">
+                            <i class="fas fa-chart-line text-indigo-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 ml-4">Demande Croissante</h3>
+                    </div>
+                    <p class="text-gray-600">Ces produits répondent à des besoins essentiels post-pandémie : santé, maison confortable, durabilité environnementale.</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-teal-50 rounded-2xl p-8 border border-green-100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-100 rounded-full p-3">
+                            <i class="fas fa-euro-sign text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 ml-4">Marges Élevées</h3>
+                    </div>
+                    <p class="text-gray-600">Les niches premium (bien-être, luxe, écologie) permettent des marges de 50 à 250% selon la valorisation perçue.</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-50 to-red-50 rounded-2xl p-8 border border-orange-100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-orange-100 rounded-full p-3">
+                            <i class="fas fa-users text-orange-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 ml-4">Concurrence Modérée</h3>
+                    </div>
+                    <p class="text-gray-600">Contrairement à l'électronique ou la mode généraliste, ces niches spécialisées ont moins de concurrents établis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    Questions <span class="text-indigo-600">Fréquentes</span>
+                </h2>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <button class="flex justify-between items-center w-full text-left focus:outline-none">
+                        <span class="text-lg font-medium text-gray-900">Comment choisir entre BigBuy et CJ Dropshipping ?</span>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600">
+                        <p>BigBuy est idéal pour une livraison rapide en Europe (24-48h) avec un catalogue généraliste. CJ Dropshipping offre des prix plus bas mais des délais plus longs depuis la Chine. Choisissez BigBuy pour la qualité et la rapidité, CJ pour les prix compétitifs et la variété.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <button class="flex justify-between items-center w-full text-left focus:outline-none">
+                        <span class="text-lg font-medium text-gray-900">Quel est le meilleur créneau pour débuter ?</span>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600">
+                        <p>Pour les débutants, nous recommandons les accessoires de fitness, les produits écologiques ou les fournitures pour animaux. Ces niches ont une demande constante, des marges intéressantes et une barrière à l'entrée accessible.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <button class="flex justify-between items-center w-full text-left focus:outline-none">
+                        <span class="text-lg font-medium text-gray-900">Faut-il un stock pour le dropshipping ?</span>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600">
+                        <p>Non, c'est l'avantage principal du dropshipping ! Vous ne gérez aucun stock. Les fournisseurs expédient directement à vos clients. Vous ne payez que ce que vous vendez.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <button class="flex justify-between items-center w-full text-left focus:outline-none">
+                        <span class="text-lg font-medium text-gray-900">Comment gérer les retours et réclamations ?</span>
+                        <i class="fas fa-chevron-down text-gray-400 transform transition-transform"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600">
+                        <p>Choisissez des fournisseurs avec des politiques de retour claires. BigBuy et Spocket offrent un excellent service client. Pour les produits chinois, utilisez des agents de sourcing fiables qui inspectent la qualité avant expédition.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-lg mx-auto md:max-w-none md:grid md:grid-cols-2 md:gap-8">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl mb-8">
+                        Prêt à <span class="text-indigo-600">Commencer ?</span>
+                    </h2>
+                    <p class="text-lg text-gray-500 mb-8">
+                        Contactez-nous pour une consultation personnalisée ou commencez directement avec nos fournisseurs recommandés.
+                    </p>
+                    <div class="flex flex-col space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-indigo-600 mr-3"></i>
+                            <span class="text-gray-600">contact@dropmarketpro.fr</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-indigo-600 mr-3"></i>
+                            <span class="text-gray-600">+33 1 23 45 67 89</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-indigo-600 mr-3"></i>
+                            <span class="text-gray-600">Paris, France</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-2xl p-8">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="nom" class="block text-sm font-medium text-gray-700">Nom</label>
+                            <input type="text" id="nom" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm p-3 border">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm p-3 border">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                            <textarea id="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm p-3 border"></textarea>
+                        </div>
+                        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition">
+                            Envoyer le Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">DropMarket Pro</h3>
+                    <p class="text-gray-400 text-sm">Votre partenaire de confiance pour le dropshipping en Europe.</p>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold mb-4">Fournisseurs</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white">BigBuy</a></li>
+                        <li><a href="#" class="hover:text-white">Spocket</a></li>
+                        <li><a href="#" class="hover:text-white">CJ Dropshipping</a></li>
+                        <li><a href="#" class="hover:text-white">Syncee</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold mb-4">Ressources</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white">Guide du Dropshipping</a></li>
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Tutoriels</a></li>
+                        <li><a href="#" class="hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm font-semibold mb-4">Légal</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white">Mentions Légales</a></li>
+                        <li><a href="#" class="hover:text-white">Politique de Confidentialité</a></li>
+                        <li><a href="#" class="hover:text-white">CGV</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700 text-center text-sm text-gray-400">
+                <p>&copy; 2025 DropMarket Pro. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll pour les ancres
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Animation au scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card-hover').forEach((el) => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
